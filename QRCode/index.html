@@ -225,7 +225,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:calc(1
 .tut-btn:hover{background:#505050;color:var(--white);}
 .tut-btn:focus-visible{outline:3px solid var(--white);outline-offset:2px;}
 /* WHY static on phones: in the corner it would sit on top of the centered headline. */
-@media(max-width:720px){.tut-btn{position:static;display:block;width:fit-content;margin:0 0 16px auto;font-size:12.5px;padding:8px 13px;}}
+@media(max-width:720px){.tut-btn{position:static;display:block;width:fit-content;margin:0 auto 16px;font-size:12.5px;padding:8px 13px;}}
 @media(prefers-reduced-motion:reduce){.tut-btn{transition:none;}}
 #hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,138,46,.18) 0%,transparent 70%);pointer-events:none;}
 .hero-eyebrow{display:inline-block;padding:5px 16px;border-radius:20px;border:1px solid rgba(201,138,46,.4);background:rgba(201,138,46,.08);font-size:.72rem;font-weight:600;letter-spacing:.08em;color:var(--gold2);margin-bottom:22px;font-family:'Cinzel',serif;text-transform:uppercase;}
@@ -598,6 +598,22 @@ footer a{color:var(--muted);}footer a:hover{color:var(--white);}
   .two-col{grid-template-columns:1fr;}
   .design-grid{grid-template-columns:1fr;}
 }
+/* WHY (Hali, phones + installed app): center the whole top bar -- brand on
+   its own centered line, Get Started on the next line, then Features /
+   Generator / Sign In centered under it -- and spread the two generator
+   tabs and a two-line Community Inspiration button evenly across one row. */
+@media(max-width:720px){
+  nav{flex-direction:column;justify-content:center;}
+  .nav-brand{justify-content:center;}
+  #nav-right{justify-content:center;}
+  #nav-signup{order:-2;}
+  /* WHY a zero-height full-width item: forces a line break right after
+     Get Started so the other buttons start their own centered row. */
+  #nav-right::before{content:'';order:-1;flex-basis:100%;height:0;}
+  .tab-row{justify-content:space-evenly;align-items:center;}
+  .comm-btn-top{margin-left:0;white-space:normal;text-align:center;line-height:1.25;padding:6px 14px;}
+  .comm-btn-top span{display:block;}
+}
 </style>
 <!-- WHY these tags: they let phones install /QRCode as an app. The manifest serves
      Android and desktop; the apple- tags serve iPhones, which skip most of the manifest. -->
@@ -700,7 +716,7 @@ footer a{color:var(--muted);}footer a:hover{color:var(--white);}
       <button class="tab" id="tab-static" onclick="switchTab('static')">Static — Free Forever</button>
       <button class="tab active" id="tab-dynamic" onclick="switchTab('dynamic')">Dynamic — Free to Start</button>
       <!-- WHY right side of the tab row: Hali -- "the community inspirational board button should be on the right side when you get to the generator." -->
-      <a class="comm-btn comm-btn-top" href="/QRCode/Community/" style="text-decoration:none;">Community Inspiration</a>
+      <a class="comm-btn comm-btn-top" href="/QRCode/Community/" style="text-decoration:none;"><span>Community</span> <span>Inspiration</span></a>
     </div>
 
     <!-- STATIC -->
