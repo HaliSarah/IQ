@@ -1,0 +1,12 @@
+# Title:       _redirects
+# Author:      Hali Sarah Parsons
+# Date:        2026-12-01
+# Modified By: Claude (Anthropic)
+# Description: Lets visitors type the digital products link as "all" or "All".
+#   WHY redirects, not extra folders: a Mac can't hold ALL, All and all side by
+#   side, and URLs are case-sensitive, so these send the other spellings to ALL.
+#   WHY 301: tells browsers and Google that ALL is the one real address.
+/Products/Digital/all /Products/Digital/ALL/ 301
+/Products/Digital/all/* /Products/Digital/ALL/:splat 301
+/Products/Digital/All /Products/Digital/ALL/ 301
+/Products/Digital/All/* /Products/Digital/ALL/:splat 301
