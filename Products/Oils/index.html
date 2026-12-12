@@ -104,6 +104,22 @@
 }
   </script>
   <!-- SEO:end -->
+
+  <!-- PAGETEXT:css (WHY: lets the page scroll so the text below the frame is really visible, not hidden) -->
+  <style>
+    html, body { height:auto !important; overflow-x:hidden !important; overflow-y:auto !important; }
+    #wix-frame { position:relative !important; display:block; height:100vh !important; }
+    #page-text { background:#2a2720; color:#efe6d6; font-family:Georgia,'Palatino Linotype',serif;
+      padding:3rem 1.25rem 4rem; line-height:1.7; }
+    #page-text .wrap { max-width:860px; margin:0 auto; }
+    #page-text nav { font-size:.8rem; letter-spacing:.08em; margin-bottom:1.25rem; color:rgba(201,138,46,.85); }
+    #page-text a { color:#c98a2e; }
+    #page-text h1 { font-family:'Cinzel Decorative','Palatino Linotype',serif; color:#c98a2e;
+      font-size:1.5rem; margin-bottom:1rem; }
+    #page-text h2 { font-size:1.05rem; color:#c98a2e; margin:2rem 0 .6rem; }
+    #page-text p { margin-bottom:1rem; }
+    #page-text ul { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; }
+  </style>
 </head>
 <body>
   <div id="loader">
@@ -113,6 +129,20 @@
   </div>
   <iframe id="wix-frame" src="https://iqproductionz.wixsite.com/iqpr/oils" title="Oils | I.Q. Productionz"
     allow="autoplay; fullscreen; payment" loading="eager"></iframe>
+  <!-- PAGETEXT:start (WHY: real text for Google and visitors; fixes Soft 404) -->
+  <main id="page-text">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb"><a href="https://iqproductionz.com/">I.Q. Productionz</a> &rsaquo; <a href="https://iqproductionz.com/Products/Oils/">Oils</a></nav>
+      <h1>Oils</h1>
+      <p>Entertainment &amp; Metaphysical Health METAPHYSICAL OILS Our shamanic oils are carefully prepared with source guidance and infused intentions. Browse available products below for item specifics or contact us directly for a custom product. TANGIBLE TANGERINE Tangible Tangerine Oil is for Magical Manifestation.</p>
+      <p>It was made using a glass dehydration procedure to ensure freshness and organic energy. (3.7 ml) Directions For Use: Apply 1 drop on four knuckles atop of hand. Use other hand to massage by threading fingers. Repeat on opposite hand. Bring hands to prayer mantra and set intention.</p>
+      <p>Price: $9.99 MESMORIZING MANGO Mesmerizing Mango Oil is for Vision Enhancement. It was made using a glass dehydration procedure to ensure freshness and organic energy. (3.7 ml) Directions For Use: Apply 2 drops to thumb knuckle closest to thumbnail. Share oil in the same location on opposite hand.</p>
+      <p>Circle on bone structure surrounding eyes 12x outward and 9x inward. Price: $9.99 GROUNDING GRAPEFRUIT Grounding Grapefruit Oil is for Mental Clarity. It was made using a glass dehydration procedure to ensure freshness and organic energy. (3.7 ml) Directions For Use: Apply 2 drops on thumb mound of palm.</p>
+      <p>Rub with the opposite hand&#x27;s thumb mound. Massage forehead with both thumb mounds. Price: $9.99</p>
+      <p><a href="https://iqproductionz.wixsite.com/iqpr/oils" rel="nofollow">Open the full page</a></p>
+    </div>
+  </main>
+  <!-- PAGETEXT:end -->
   <script>
     const frame  = document.getElementById('wix-frame');
     const loader = document.getElementById('loader');

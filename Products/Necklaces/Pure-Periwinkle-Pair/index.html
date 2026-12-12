@@ -93,6 +93,22 @@
 }
   </script>
   <!-- SEO:end -->
+
+  <!-- PAGETEXT:css (WHY: lets the page scroll so the text below the frame is really visible, not hidden) -->
+  <style>
+    html, body { height:auto !important; overflow-x:hidden !important; overflow-y:auto !important; }
+    #wix-frame { position:relative !important; display:block; height:100vh !important; }
+    #page-text { background:#2a2720; color:#efe6d6; font-family:Georgia,'Palatino Linotype',serif;
+      padding:3rem 1.25rem 4rem; line-height:1.7; }
+    #page-text .wrap { max-width:860px; margin:0 auto; }
+    #page-text nav { font-size:.8rem; letter-spacing:.08em; margin-bottom:1.25rem; color:rgba(201,138,46,.85); }
+    #page-text a { color:#c98a2e; }
+    #page-text h1 { font-family:'Cinzel Decorative','Palatino Linotype',serif; color:#c98a2e;
+      font-size:1.5rem; margin-bottom:1rem; }
+    #page-text h2 { font-size:1.05rem; color:#c98a2e; margin:2rem 0 .6rem; }
+    #page-text p { margin-bottom:1rem; }
+    #page-text ul { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; }
+  </style>
 </head>
 <body>
   <div id="loader">
@@ -103,6 +119,17 @@
   <iframe id="wix-frame" src="https://iqproductionz.wixsite.com/iqpr/necalaces?lightbox=dataItem-l97sf0ii"
     title="Pure Periwinkle Pair | I.Q. Productionz"
     allow="autoplay; fullscreen; payment" loading="eager"></iframe>
+  <!-- PAGETEXT:start (WHY: real text for Google and visitors; fixes Soft 404) -->
+  <main id="page-text">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb"><a href="https://iqproductionz.com/">I.Q. Productionz</a> &rsaquo; <a href="https://iqproductionz.com/Products/Necklaces/">Necklaces</a> &rsaquo; <a href="https://iqproductionz.com/Products/Necklaces/Pure-Periwinkle-Pair/">Pure Periwinkle Pair</a></nav>
+      <h1>Pure Periwinkle Pair</h1>
+      <p>The Pure Periwinkle Pair has the dimensions of 1 &amp; 6/32&quot; X 1&quot; &amp; 6/32&quot; X 1/4&quot; (inches). It contains two unique periwinkles channeling the cleansing attributes of the ocean and representing unity. A pure copper wrapped, double terminated quartz crystal filters energy. Other materials within include selenite, aluminum, steel and 24k gold.</p>
+      <p>Price: $14.99</p>
+      <p><a href="https://iqproductionz.wixsite.com/iqpr/necalaces?lightbox=dataItem-l97sf0ii" rel="nofollow">Open the full page</a></p>
+    </div>
+  </main>
+  <!-- PAGETEXT:end -->
   <script>
     const frame  = document.getElementById('wix-frame');
     const loader = document.getElementById('loader');

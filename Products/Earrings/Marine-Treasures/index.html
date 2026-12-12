@@ -93,6 +93,22 @@
 }
   </script>
   <!-- SEO:end -->
+
+  <!-- PAGETEXT:css (WHY: lets the page scroll so the text below the frame is really visible, not hidden) -->
+  <style>
+    html, body { height:auto !important; overflow-x:hidden !important; overflow-y:auto !important; }
+    #wix-frame { position:relative !important; display:block; height:100vh !important; }
+    #page-text { background:#2a2720; color:#efe6d6; font-family:Georgia,'Palatino Linotype',serif;
+      padding:3rem 1.25rem 4rem; line-height:1.7; }
+    #page-text .wrap { max-width:860px; margin:0 auto; }
+    #page-text nav { font-size:.8rem; letter-spacing:.08em; margin-bottom:1.25rem; color:rgba(201,138,46,.85); }
+    #page-text a { color:#c98a2e; }
+    #page-text h1 { font-family:'Cinzel Decorative','Palatino Linotype',serif; color:#c98a2e;
+      font-size:1.5rem; margin-bottom:1rem; }
+    #page-text h2 { font-size:1.05rem; color:#c98a2e; margin:2rem 0 .6rem; }
+    #page-text p { margin-bottom:1rem; }
+    #page-text ul { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; }
+  </style>
 </head>
 <body>
   <div id="loader">
@@ -103,6 +119,18 @@
   <iframe id="wix-frame" src="https://iqproductionz.wixsite.com/iqpr/earings?lightbox=dataItem-l90gceg4"
     title="Out of the Box Marine Treasures | I.Q. Productionz"
     allow="autoplay; fullscreen; payment" loading="eager"></iframe>
+  <!-- PAGETEXT:start (WHY: real text for Google and visitors; fixes Soft 404) -->
+  <main id="page-text">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb"><a href="https://iqproductionz.com/">I.Q. Productionz</a> &rsaquo; <a href="https://iqproductionz.com/Products/Earrings/">Earrings</a> &rsaquo; <a href="https://iqproductionz.com/Products/Earrings/Marine-Treasures/">Marine Treasures</a></nav>
+      <h1>Out of the Box Marine Treasures</h1>
+      <p>The Marine Treasures earring pair enhances your inner light by securing your desire to be who you are . The egg shape represents balance by allowing you the choice to create your intentions and dispel all doubt, fear and other negative aspects. The square represents structure which can be your foundation to build upon.</p>
+      <p>The color green can represent transformation and healing . Hints of green and gold are flecked throughout to represent beauty and growth. Small brass coils team up together, each coil adding to the intensity of the energy that is generated. Additional materials enclosed are aluminum, selenite &amp; quartz.</p>
+      <p>The orgone portion of the square earring measures about 1/2 &#x27;&#x27; X 1/2&#x27;&#x27; with a depth of 4/32&quot;. The orgone portion of the egg-shaped earring measures about 1/2 &#x27;&#x27; X 1/4 &#x27;&#x27; with a depth of 4/32&quot;. Their posts are approximately 1/2&quot; X 1/32&quot; and their backings are 1/4&quot; spheres. Price: $9.99</p>
+      <p><a href="https://iqproductionz.wixsite.com/iqpr/earings?lightbox=dataItem-l90gceg4" rel="nofollow">Open the full page</a></p>
+    </div>
+  </main>
+  <!-- PAGETEXT:end -->
   <script>
     const frame  = document.getElementById('wix-frame');
     const loader = document.getElementById('loader');
