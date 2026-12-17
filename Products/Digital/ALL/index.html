@@ -3,8 +3,8 @@
   Title:       All Digital Products
   Author:      Hali Sarah Parsons
   Date:        2026-11-23
-  Modified By: Claude (Anthropic), 2026-11-23
-  Description: Every digital product by I.Q. Productionz: interview prep kits, business planners and templates.
+  Modified By: Claude (Anthropic), 2026-12-17
+  Description: Every digital product by I.Q. Productionz, grouped into named sections with jump links.
 -->
 <html lang="en">
 <head>
@@ -59,6 +59,20 @@
   .new-drop .card img { aspect-ratio:4/5; }
   .new-drop .btn { width:auto; padding:13px 26px; margin-top:16px; }
   @media (max-width:820px) { .new-drop .grid { grid-template-columns:repeat(2,1fr); } .new-drop { grid-template-columns:1fr; } .new-drop .reel { max-width:220px; margin:0 auto; } }
+  /* Named shelves: big headers people can scan for, with jump links at the top. */
+  .jump { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 26px; }
+  .jump a { padding:9px 16px; border:1px solid var(--gold); border-radius:99px; color:var(--gold-lt); text-decoration:none; font-weight:600; font-size:.92rem; }
+  .jump a:hover { background:var(--gold); color:#222; }
+  section[id] { scroll-margin-top:16px; }
+  .shelf { margin-top:54px; padding-top:26px; border-top:1px solid var(--gold); }
+  .shelf h2, .know h2 { margin:0 0 4px; font-size:clamp(1.6rem,4vw,2.2rem); color:var(--gold-lt); }
+  .know h2 { margin:6px 0; }
+  .shelf .lede { margin:0 0 18px; }
+  /* WHY wide: the bundle holds all 3 kits, so it closes the section with the most weight. */
+  .new-drop .card.wide { grid-column:1/-1; flex-direction:row; align-items:center; }
+  .new-drop .card.wide img { width:26%; }
+  /* WHY only on wide screens: phones show one card per row, so there is no gap to fill. */
+  @media (min-width:1100px) { .card.two { grid-column:span 2; flex-direction:row; } .card.two img { width:45%; aspect-ratio:auto; } }
   .product { display:grid; grid-template-columns:1.15fr 1fr; gap:32px; align-items:start; }
   .stage { border:1px solid var(--line); border-radius:var(--r); overflow:hidden; background:#000; }
   .stage img, .stage video { display:block; width:100%; height:auto; max-height:70vh; object-fit:contain; margin:0 auto; }
@@ -102,8 +116,10 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/Products/Digital/">Digital Products</a> › All</nav>
   <h1>More Digital Products by IQ</h1>
   <p class="lede">Instant downloads you open right in your browser.</p>
+  <!-- WHY jump links: shoppers go straight to the shelf that fits them instead of scrolling past everything. -->
+  <nav class="jump" aria-label="Jump to a section"><a href="#signal-to-sale">Signal→Sale</a><a href="#know-thyself">Know Thyself</a><a href="#no-face-no-problem">No Face, No Problem</a><a href="#put-ai-to-work">Put AI to Work</a><a href="#be-the-boss">Be the Boss</a><a href="#beauty-biz">Beauty Biz</a><a href="#land-the-job">Land the Job</a></nav>
   <!-- New drop sits at the top per Hali's request; the reel autoplays muted so it plays on phones. -->
-  <section class="new-drop" aria-labelledby="newDrop">
+  <section class="new-drop" id="signal-to-sale" aria-labelledby="newDrop">
     <a class="reel" href="/Products/Digital/ALL/SignalToSale/" aria-label="Signal→Sale: The Full Bundle"><video src="/Products/Digital/ALL/SignalToSale/signal-to-sale-reel.mp4" poster="/Products/Digital/ALL/SignalToSale/signal-to-sale-carousel-1.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
     <div>
       <span class="tag">New · Signal→Sale</span>
@@ -131,18 +147,14 @@
     </div>
   </section>
   <!-- Life Kits sit right under the Signal->Sale section, per Hali: Dreamcatcher, growth workbooks, then the bundle. -->
-  <section class="new-drop" aria-labelledby="lifeDrop">
+  <section class="new-drop know" id="know-thyself" aria-labelledby="lifeDrop">
     <a class="reel" href="/Products/Digital/ALL/Dreamcatcher/" aria-label="Dreamcatcher: Dream Life Planner"><video src="/Products/Digital/ALL/Dreamcatcher/dreamcatcher-reel.mp4" poster="/Products/Digital/ALL/Dreamcatcher/dreamcatcher-carousel-1.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
     <div>
-      <span class="tag">New · Life Kits</span>
-      <h2 id="lifeDrop">Stop surviving. Start steering.</h2>
-      <p class="lede" style="margin:0">Interactive personal-growth workbooks you fill in right in your browser: dream it, see yourself clearly, get unstuck, then reset in 30 days.</p>
+      <span class="tag">Life Kits</span>
+      <h2 id="lifeDrop">Know Thyself</h2>
+      <p class="lede" style="margin:0">Stop surviving. Start steering. Workbooks you fill in right in your browser: see yourself clearly, get unstuck, dream it, then reset in 30 days.</p>
       <a class="btn" href="/Products/Digital/ALL/LifelineReset/">Get all 3 + the 30-day reset: <s style="opacity:.7">$35.97</s> $24.99</a>
       <div class="grid">
-    <a class="card" href="/Products/Digital/ALL/Dreamcatcher/">
-      <img src="/Products/Digital/ALL/Dreamcatcher/dreamcatcher-carousel-1.jpg" alt="" loading="lazy">
-      <div class="body"><h3>Dreamcatcher</h3><p>Plan your dream life.</p><span class="price">$11.99</span></div>
-    </a>
     <a class="card" href="/Products/Digital/ALL/MirrorCheck/">
       <img src="/Products/Digital/ALL/MirrorCheck/mirror-check-carousel-1.jpg" alt="" loading="lazy">
       <div class="body"><h3>Mirror Check</h3><p>See yourself clearly.</p><span class="price">$11.99</span></div>
@@ -151,33 +163,76 @@
       <img src="/Products/Digital/ALL/FiveBlindSpots/five-blind-spots-carousel-1.jpg" alt="" loading="lazy">
       <div class="body"><h3>Five Blind Spots</h3><p>Get unstuck.</p><span class="price">$11.99</span></div>
     </a>
-    <a class="card" href="/Products/Digital/ALL/LifelineReset/">
+    <a class="card" href="/Products/Digital/ALL/Dreamcatcher/">
+      <img src="/Products/Digital/ALL/Dreamcatcher/dreamcatcher-carousel-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Dreamcatcher</h3><p>Plan your dream life.</p><span class="price">$11.99</span></div>
+    </a>
+    <a class="card" href="/Products/Digital/ALL/YourRealityGenie/">
+      <img src="/Products/Digital/ALL/YourRealityGenie/your-reality-genie-carousel-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Your Reality Genie</h3><p>Reset a belief in 7 days.</p><span class="price">$11.99</span></div>
+    </a>
+    <a class="card wide" href="/Products/Digital/ALL/LifelineReset/">
       <img src="/Products/Digital/ALL/LifelineReset/lifeline-reset-carousel-1.jpg" alt="" loading="lazy">
       <div class="body"><h3>Lifeline Reset</h3><p>All 3 + a 30-day reset.</p><span class="price"><s style="color:var(--muted);font-weight:500">$35.97</s> $24.99 <span style="font-size:.8em;color:var(--muted)">save $10.98</span></span></div>
     </a>
       </div>
     </div>
   </section>
-  <div class="grid">
-    <a class="card" href="/Products/Digital/ALL/BeYourOwnBoss/">
-      <img src="/Products/Digital/ALL/BeYourOwnBoss/be-your-own-boss-carousel-1.jpg" alt="" loading="lazy">
-      <div class="body"><h3>Be Your Own Boss: Company-of-One Workbook</h3><p>The skills you have are the business. Turn the problems you already solve into a one-person business: prove people will pay, land your first client, then add AI helpers so you can grow without hiring a team.</p><span class="price">$17.99</span></div>
+  <section class="shelf" id="no-face-no-problem" aria-labelledby="no-face-no-problem-h">
+    <h2 id="no-face-no-problem-h">No Face, No Problem</h2>
+    <p class="lede">Build a following and sell without ever being on camera.</p>
+    <div class="grid">
+    <a class="card" href="/Products/Digital/ALL/FacelessProfitTrio/">
+      <img src="/Products/Digital/ALL/FacelessProfitTrio/faceless-profit-trio-etsy-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Faceless Profit Trio: 3-Kit Bundle</h3><p>One topic, three channels, no camera. YouTube builds trust, Pinterest gets signups and AI avatars sell products: three faceless kits and one hub that runs them together in about an hour a day.</p><span class="price"><s style="color:var(--muted);font-weight:500">$44.97</s> $29.99 <span style="font-size:.8em;color:var(--muted)">save $14.98</span></span></div>
     </a>
+    <a class="card" href="/Products/Digital/ALL/AvatarShopStudio/">
+      <img src="/Products/Digital/ALL/AvatarShopStudio/avatar-shop-studio-etsy-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Avatar Shop Studio: AI Avatar Videos for TikTok Shop</h3><p>Sell products with AI avatars, no camera. Build a library of fictional models, scenes and real products, then turn them into short, accurate, labeled videos for TikTok Shop.</p><span class="price">$14.99</span></div>
+    </a>
+    <a class="card" href="/Products/Digital/ALL/PinToProfit/">
+      <img src="/Products/Digital/ALL/PinToProfit/pin-to-profit-etsy-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Pin to Profit: Pinterest Affiliate Kit</h3><p>Pin. Teach. Get paid. Catch Pinterest searchers with helpful pins, teach them with a real blog post, then recommend one high-ticket tool or your own digital product.</p><span class="price">$14.99</span></div>
+    </a>
+    <a class="card" href="/Products/Digital/ALL/ExplainerEngine/">
+      <img src="/Products/Digital/ALL/ExplainerEngine/explainer-engine-etsy-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Explainer Engine: Faceless YouTube Kit</h3><p>Research. Script. Explain. Find what&#x27;s already working on YouTube, write a better and fresher script, build the video without filming your face, then cut it into Shorts.</p><span class="price">$14.99</span></div>
+    </a>
+    </div>
+  </section>
+  <section class="shelf" id="put-ai-to-work" aria-labelledby="put-ai-to-work-h">
+    <h2 id="put-ai-to-work-h">Put AI to Work</h2>
+    <p class="lede">Get an AI helper, learn how it really thinks, and put it on the job.</p>
+    <div class="grid">
     <a class="card" href="/Products/Digital/ALL/NightShift/">
       <img src="/Products/Digital/ALL/NightShift/01.jpg" alt="" loading="lazy">
       <div class="body"><h3>Night Shift: AI Agent Guide</h3><p>Hire an AI partner that works the night shift: it researches, drafts products and preps your posts while you sleep.</p><span class="price"><s style="color:var(--muted);font-weight:500">$17.99</s> $12.99 <span style="font-size:.8em;color:var(--muted)">launch price</span></span></div>
     </a>
-    <a class="card" href="/Products/Digital/ALL/RoyaltyStack/">
-      <img src="/Products/Digital/ALL/RoyaltyStack/01.jpg" alt="" loading="lazy">
-      <div class="body"><h3>Royalty Stack: Kindle/KDP Playbook</h3><p>Publish one great book, then stack the next: an 8-phase Amazon KDP playbook from first idea to first royalty.</p><span class="price"><s style="color:var(--muted);font-weight:500">$14.99</s> $9.99 <span style="font-size:.8em;color:var(--muted)">launch price</span></span></div>
+    <a class="card" href="/Products/Digital/ALL/GenerativeAITakeaways/">
+      <img src="/Products/Digital/ALL/GenerativeAITakeaways/generative-ai-takeaways-etsy-2.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Generative AI Takeaways: 14 Lessons + 8 Business Uses</h3><p>AI sounds sure. That doesn&#x27;t make it right. 14 plain-English lessons from a real Generative AI final project, the honest limits, and 8 ways to use them in digital products and business.</p><span class="price">$9.99</span></div>
     </a>
-    <a class="card" href="/Products/Digital/ALL/NightShiftRoyaltyStackBundle/">
-      <img src="/Products/Digital/ALL/RoyaltyStack/01.jpg" alt="" loading="lazy">
-      <div class="body"><h3>Night Shift + Royalty Stack + Launch Roadmap Bundle</h3><p>Three ways to build income in one download: an AI agent that works overnight, a Kindle publishing playbook, and a roadmap to launch your own digital product.</p><span class="price"><s style="color:var(--muted);font-weight:500">$47.97</s> $29.99 <span style="font-size:.8em;color:var(--muted)">save $17.98</span></span></div>
+    <a class="card" href="/Products/Digital/ALL/InfographicModel/">
+      <img src="/Products/Digital/ALL/InfographicModel/build-an-infographic-model-etsy-2.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Build an Infographic Model: Step-by-Step AI Guide</h3><p>Text in, accurate infographic out. Plan it, generate it, have a second AI check it, then fix it. Pick your route: no code, $0 or a full Python app.</p><span class="price">$14.99</span></div>
     </a>
-    <a class="card" href="/Products/Digital/ALL/GlowCheckQuiz/">
-      <img src="/Products/Digital/ALL/GlowCheckQuiz/01.jpg" alt="" loading="lazy">
-      <div class="body"><h3>Glow Check Skincare Quiz Template (Beauty Pros)</h3><p>A ready-to-brand skin quiz that turns visitors into booked consultations.</p><span class="price">$24.99</span></div>
+    <a class="card" href="/Products/Digital/ALL/AIMoneySprint/">
+      <img src="/Products/Digital/ALL/AIMoneySprint/01-cover.jpg" alt="" loading="lazy">
+      <div class="body"><h3>1K AI Money Sprint (Prompt Checklist)</h3><p>Copy-and-paste AI prompts that walk you to your first $1,000 in 30 days.</p><span class="price">$14.99</span></div>
+    </a>
+    </div>
+  </section>
+  <section class="shelf" id="be-the-boss" aria-labelledby="be-the-boss-h">
+    <h2 id="be-the-boss-h">Be the Boss</h2>
+    <p class="lede">Turn an idea or a skill into something you can sell.</p>
+    <div class="grid">
+    <a class="card" href="/Products/Digital/ALL/BeYourOwnBoss/">
+      <img src="/Products/Digital/ALL/BeYourOwnBoss/be-your-own-boss-carousel-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Be Your Own Boss: Company-of-One Workbook</h3><p>The skills you have are the business. Turn the problems you already solve into a one-person business: prove people will pay, land your first client, then add AI helpers so you can grow without hiring a team.</p><span class="price">$17.99</span></div>
+    </a>
+    <a class="card" href="/Products/Digital/ALL/ZeroDollarStore/">
+      <img src="/Products/Digital/ALL/ZeroDollarStore/zero-dollar-store-prompts-etsy-1.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Zero-Dollar Store Launch: Checklist + 13 Prompts</h3><p>Copy, paste, launch. 13 ready-to-use Claude prompts and a 44-task checklist walk you from product research to a live store and 30 days of videos, with $0 upfront.</p><span class="price">$14.99</span></div>
     </a>
     <a class="card" href="/Products/Digital/ALL/LaunchRoadmap/">
       <img src="/Products/Digital/ALL/LaunchRoadmap/01.jpg" alt="" loading="lazy">
@@ -187,19 +242,40 @@
       <img src="/Products/Digital/ALL/ClientSprintPlanner/01-cover.jpg" alt="" loading="lazy">
       <div class="body"><h3>$1K Client Sprint Planner</h3><p>Work backwards from $1,000 and land your first paying clients in 20 days.</p><span class="price">$14.99</span></div>
     </a>
-    <a class="card" href="/Products/Digital/ALL/AIMoneySprint/">
-      <img src="/Products/Digital/ALL/AIMoneySprint/01-cover.jpg" alt="" loading="lazy">
-      <div class="body"><h3>1K AI Money Sprint (Prompt Checklist)</h3><p>Copy-and-paste AI prompts that walk you to your first $1,000 in 30 days.</p><span class="price">$14.99</span></div>
+    <a class="card two" href="/Products/Digital/ALL/RoyaltyStack/">
+      <img src="/Products/Digital/ALL/RoyaltyStack/01.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Royalty Stack: Kindle/KDP Playbook</h3><p>Publish one great book, then stack the next: an 8-phase Amazon KDP playbook from first idea to first royalty.</p><span class="price"><s style="color:var(--muted);font-weight:500">$14.99</s> $9.99 <span style="font-size:.8em;color:var(--muted)">launch price</span></span></div>
     </a>
-    <a class="card feature" href="/Products/Digital/ALL/InterviewReady/">
-      <img src="/Products/Digital/ALL/InterviewReady/CompleteBundle/bundle-complete.jpg" alt="" loading="lazy">
-      <div class="body"><h3>Interview Ready</h3><p>Interview prep kits for 23 in-demand careers. Single kits, subject bundles, or the complete set.</p><span class="price">From $6.99</span></div>
+    <a class="card two" href="/Products/Digital/ALL/NightShiftRoyaltyStackBundle/">
+      <img src="/Products/Digital/ALL/RoyaltyStack/01.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Night Shift + Royalty Stack + Launch Roadmap Bundle</h3><p>Three ways to build income in one download: an AI agent that works overnight, a Kindle publishing playbook, and a roadmap to launch your own digital product.</p><span class="price"><s style="color:var(--muted);font-weight:500">$47.97</s> $29.99 <span style="font-size:.8em;color:var(--muted)">save $17.98</span></span></div>
+    </a>
+    </div>
+  </section>
+  <section class="shelf" id="beauty-biz" aria-labelledby="beauty-biz-h">
+    <h2 id="beauty-biz-h">Beauty Biz</h2>
+    <p class="lede">Book more clients and keep up with every one of them.</p>
+    <div class="grid">
+    <a class="card feature" href="/Products/Digital/ALL/GlowCheckQuiz/">
+      <img src="/Products/Digital/ALL/GlowCheckQuiz/01.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Glow Check Skincare Quiz Template (Beauty Pros)</h3><p>A ready-to-brand skin quiz that turns visitors into booked consultations.</p><span class="price">$24.99</span></div>
     </a>
     <a class="card feature" href="/Products/Digital/">
       <img src="/Products/Digital/ALL/lead-trackers.jpg" alt="" loading="lazy">
       <div class="body"><h3>Lead Trackers</h3><p>Client, follow-up and reorder trackers for direct sellers, beauty consultants and skincare businesses.</p><span class="price">See the trackers</span></div>
     </a>
-  </div>
+    </div>
+  </section>
+  <section class="shelf" id="land-the-job" aria-labelledby="land-the-job-h">
+    <h2 id="land-the-job-h">Land the Job</h2>
+    <p class="lede">Walk into the interview ready.</p>
+    <div class="grid">
+    <a class="card feature" href="/Products/Digital/ALL/InterviewReady/">
+      <img src="/Products/Digital/ALL/InterviewReady/CompleteBundle/bundle-complete.jpg" alt="" loading="lazy">
+      <div class="body"><h3>Interview Ready</h3><p>Interview prep kits for 23 in-demand careers. Single kits, subject bundles, or the complete set.</p><span class="price">From $6.99</span></div>
+    </a>
+    </div>
+  </section>
 </main>
 <footer>
   <nav class="foot-nav" aria-label="Footer"><a href="https://iqproductionz.com/">Home</a><a href="/Products/Digital/ALL/">Digital Products</a><a href="https://iqproductionz.com/Products">All Products</a></nav>
